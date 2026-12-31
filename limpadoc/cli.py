@@ -5,9 +5,9 @@ import zipfile
 from pathlib import Path
 from xml.parsers.expat import ExpatError
 
-from . import word
+from . import pdf, word
 
-CLEANERS = {".docx": word.clean}
+CLEANERS = {".docx": word.clean, ".pdf": pdf.clean}
 
 
 def main(argv=None):
