@@ -11,3 +11,11 @@ python -m limpadoc proposta.docx
 ```
 
 Gera `proposta-limpo.docx` sem nome de autor e empresa, comentários e alterações marcadas (as alterações são aceitas). Texto oculto é avisado, não removido. Os dados dentro das fotos não são mexidos. O original nunca muda.
+
+## PDF
+
+```
+python -m limpadoc proposta.pdf
+```
+
+Apaga nomes de autor e de programa numa cópia do mesmo tamanho. Comentários, e nomes guardados em partes comprimidas, são avisados como NÃO removidos. PDF protegido é recusado.
