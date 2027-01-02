@@ -1,4 +1,4 @@
-![LimpaDoc](capa-limpadoc-animado.gif)
+![LimpaDoc](capa-limpadoc-melhor-forte.gif)
 
 # LimpaDoc
 
