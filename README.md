@@ -1,3 +1,5 @@
+![LimpaDoc](capa-limpadoc-animado.gif)
+
 # LimpaDoc
 
 [![tests](https://github.com/gazzire/LimpaDoc/actions/workflows/tests.yml/badge.svg)](https://github.com/gazzire/LimpaDoc/actions/workflows/tests.yml)
